@@ -11,15 +11,18 @@
 ```text
 ronakserry@github
 -------------------------
+If you want to talk: 
+Email: rounakserry@gmail.com
+-------------------------
 OS: Arch Linux x86_64
 Shell: zsh
 Pronouns: She/Her
 Location: Shiraz / Tehran
 Frameworks: React, Django
 Languages: JavaScript, Python
-Learning: Deep Learning
+Learning: Neural Networks, CNNs, PyTorch
 Hobbies: Gaming, Art, D&D
-Commits (last year): 18
+Commits (last year): 19
 Stars: 9
 ```
 
