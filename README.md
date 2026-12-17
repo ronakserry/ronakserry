@@ -1,6 +1,12 @@
+<div align="center">
+
 > neofetch
 
-<img align="left" src="./assets/eye.png" width="280" alt="pixel art" />
+</div>
+
+<p align="center">
+  <img src="./assets/eye.png" width="180" alt="pixel art" />
+</p>
 
 ```text
 ronakserry@github
@@ -13,10 +19,8 @@ Frameworks: React, Django
 Languages: JavaScript, Python
 Learning: Deep Learning
 Hobbies: Gaming, Art, D&D
-Commits (last year): 15
+Commits (last year): 18
 Stars: 9
 ```
-
-<br clear="left" />
 
 <!-- Statistics are updated automatically by GitHub Actions. -->
