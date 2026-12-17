@@ -17,12 +17,11 @@ Email: rounakserry@gmail.com
 OS: Arch Linux x86_64
 Shell: zsh
 Pronouns: She/Her
-Location: Shiraz / Tehran
 Frameworks: React, Django
 Languages: JavaScript, Python
 Learning: Neural Networks, CNNs, PyTorch
 Hobbies: Gaming, Art, D&D
-Commits (last year): 19
+Commits (last year): 20
 Stars: 9
 ```
 
