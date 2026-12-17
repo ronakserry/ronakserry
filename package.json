@@ -1,0 +1,13 @@
+{
+    "name": "ronakserry-neofetch-profile",
+    "version": "1.0.0",
+    "private": true,
+    "description": "Automatically updates GitHub profile README statistics",
+    "scripts": {
+      "start": "node index.js"
+    },
+    "engines": {
+      "node": ">=20"
+    }
+}
+  
