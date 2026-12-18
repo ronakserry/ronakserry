@@ -21,7 +21,7 @@ Frameworks: React, Django
 Languages: JavaScript, Python
 Learning: Neural Networks, CNNs, PyTorch
 Hobbies: Gaming, Art, D&D
-Commits (last year): 20
+Commits (last year): 22
 Stars: 9
 ```
 
